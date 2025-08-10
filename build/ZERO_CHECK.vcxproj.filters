@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\crypto\mini-chain-cpp\build\CMakeFiles\025b84f455b1e5d8496bb0f72bf2fb59\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A30C50B3-644B-3EB0-A7A5-CC4CF913B208}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
